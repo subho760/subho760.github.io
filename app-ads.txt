@@ -1,5 +1,4 @@
 google.com, pub-6788283018764908, DIRECT, f08c47fec0942fa0
-google.com, pub-6788283018764908, DIRECT, f08c47fec0942fa0
 adwmg.com, 159512, RESELLER, c9668a22012618e7
 appade.in, 106246, RESELLER
 appnexus.com, 11826, RESELLER, f5eb79cb980f11d1
