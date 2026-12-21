@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Apps by Subho | Official Developer Website</title>
+  <title>Projects of Night Shadow | Official Developer Portal</title>
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -16,46 +16,55 @@
     .container {
       max-width: 720px;
       margin: 48px auto;
-      padding: 32px;
+      padding: 36px;
       background: #ffffff;
       border-radius: 12px;
       box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
     }
+    .badge {
+      display: inline-block;
+      background-color: #e2e8f0;
+      color: #334155;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
     h1 {
-      margin-top: 0;
-      font-size: 1.8rem;
+      margin: 0 0 12px 0;
+      font-size: 1.9rem;
       color: #0f172a;
     }
     h2 {
-      font-size: 1.25rem;
+      font-size: 1.2rem;
       margin-top: 28px;
       color: #0f172a;
       border-bottom: 1px solid #e2e8f0;
       padding-bottom: 6px;
     }
-    .app-card {
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .card {
       background: #f1f5f9;
       padding: 16px;
       border-radius: 8px;
-      margin-top: 12px;
     }
-    .app-card h3 {
+    .card h3 {
       margin: 0 0 6px 0;
-      font-size: 1.1rem;
+      font-size: 1.05rem;
+      color: #0f172a;
     }
-    .btn {
-      display: inline-block;
-      margin-top: 8px;
-      padding: 8px 14px;
-      background-color: #2563eb;
-      color: #ffffff;
-      text-decoration: none;
-      border-radius: 6px;
-      font-size: 0.9rem;
-      font-weight: 500;
-    }
-    .btn:hover {
-      background-color: #1d4ed8;
+    .card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: #475569;
     }
     .footer {
       margin-top: 32px;
@@ -75,28 +84,32 @@
 </head>
 <body>
   <div class="container">
-    <h1>Apps by Subho</h1>
+    <span class="badge">Software, Apps &amp; Game Development</span>
+    <h1>Projects of Night Shadow</h1>
     <p>
-      Welcome to the official developer website for Android apps and games built with Unity. 
-      We focus on clean, lightweight utilities and mobile experiences designed for everyday use.
+      Welcome to the official developer website of <strong>Night Shadow</strong>. We build and publish mobile applications, interactive games, and practical software designed for reliability, speed, and everyday use.
     </p>
 
-    <h2>Published Applications</h2>
-    <div class="app-card">
-      <h3>Easy Unit Converter</h3>
-      <p>
-        A fast, offline-capable unit conversion tool for everyday measurements including length, weight, temperature, area, and volume.
-      </p>
-      <!-- Replace the href below with your actual Google Play Store app link once live -->
-      <a class="btn" href="https://google.com" target="_blank" rel="noopener noreferrer">
-        View on Google Play
-      </a>
+    <h2>What We Create</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Mobile Apps</h3>
+        <p>Lightweight, fast utility and productivity applications crafted for smooth Android performance.</p>
+      </div>
+      <div class="card">
+        <h3>Games</h3>
+        <p>Engaging mobile gaming experiences developed with Unity for players worldwide.</p>
+      </div>
+      <div class="card">
+        <h3>Software</h3>
+        <p>Clean, purpose-built digital tools focused on simplicity and user privacy.</p>
+      </div>
     </div>
 
     <h2>Support &amp; Legal</h2>
     <p>
-      For app support, feedback, or privacy inquiries, please contact: 
-      <a href="mailto:darknightshadow.dev@gmail.com">darknightshadow.dev@gmail.com</a>
+      For technical support, user feedback, or privacy inquiries, contact us at:<br />
+      <a href="mailto:nightshadow5g@gmail.com">nightshadow5g@gmail.com</a>
     </p>
     <p>
       <a href="privacy-policy.html">Privacy Policy</a> &bull; 
@@ -104,7 +117,7 @@
     </p>
 
     <div class="footer">
-      &copy; 2026 Subho. All rights reserved.
+      &copy; 2026 Night Shadow. All rights reserved.
     </div>
   </div>
 </body>
